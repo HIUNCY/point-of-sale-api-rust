@@ -1,0 +1,24 @@
+[package]
+name = "pos-warung-api"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anyhow = "1.0.99"
+async-trait = "0.1.89"
+axum = { version = "0.8.4", features = ["macros", "multipart"] }
+bigdecimal = { version = "0.4.8", features = ["serde"] }
+chrono = { version = "0.4.42", features = ["serde"] }
+config = "0.15.15"
+dotenvy = "0.15.7"
+serde = { version = "1.0.219", features = ["derive"] }
+serde_json = "1.0.143"
+sqlx = { version = "0.8.6", features = ["runtime-tokio-rustls", "postgres", "uuid", "chrono", "migrate", "bigdecimal", "rust_decimal"] }
+thiserror = "2.0.16"
+tokio = { version = "1.47.1", features = ["full"] }
+tower = { version = "0.5.2", features = ["util"] }
+tower-http = { version = "0.6.6", features = ["cors", "trace"] }
+tracing = "0.1.41"
+tracing-subscriber = { version = "0.3.20", features = ["env-filter"] }
+uuid = { version = "1.18.1", features = ["v4", "serde"] }
+validator = { version = "0.20.0", features = ["derive"] }
